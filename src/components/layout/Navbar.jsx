@@ -3,7 +3,6 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { PROFILE } from '../../data/portfolio.js';
 
 const NAV_LINKS = [
-  { id: 'systems', label: 'Systems' },
   { id: 'work', label: 'Work' },
   { id: 'skills', label: 'Skills' },
   { id: 'achievements', label: 'Achievements' },

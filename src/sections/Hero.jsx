@@ -29,10 +29,10 @@ export function Hero() {
                 <div className="lg:col-span-5">
                     <div className="flex flex-wrap items-center gap-3">
                         <a
-                            href="#systems"
+                            href="#work"
                             className="inline-flex h-11 items-center gap-2 bg-[var(--ink)] px-5 text-sm font-semibold text-[var(--paper)] transition-colors duration-150 hover:bg-[var(--acc-ink)]"
                         >
-                            Inspect the systems
+                            See the work
                             <ArrowDown size={16} strokeWidth={1.75} aria-hidden="true" />
                         </a>
                         <ul className="flex items-center gap-2">
