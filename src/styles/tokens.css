@@ -1,0 +1,38 @@
+:root {
+  /* Light canvas & elevated UI paper (aligned to reference material palette) */
+  --bg: #e6e4df;
+  --paper: #efeeea;
+  --paper-pure: #f7f6f3;
+
+  /* Charcoal ink hierarchy */
+  --ink: #272625;
+  --ink-2: rgba(39, 38, 37, 0.72);
+  --ink-3: rgba(39, 38, 37, 0.45);
+  --ink-muted: #6a6966;
+
+  /* Structural hairlines */
+  --line: rgba(39, 38, 37, 0.16);
+  --line-soft: rgba(39, 38, 37, 0.09);
+
+  /* Signal accent & trace selection */
+  --acc: #ff3d00;
+  --acc-ink: #d93400;
+  --selection-bg: color-mix(in srgb, #ff3d00 6%, #efeeea);
+
+  /* Dark architectural band */
+  --dark: #272625;
+  --dark-elevated: #2f2e2c;
+  --dark-ink: #e0ded7;
+  --dark-ink-2: rgba(224, 222, 215, 0.78);
+  --dark-ink-3: rgba(224, 222, 215, 0.5);
+  --dark-line: rgba(224, 222, 215, 0.14);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout metrics */
+  --container-max: 1200px;
+  --nav-height: 56px;
+}
